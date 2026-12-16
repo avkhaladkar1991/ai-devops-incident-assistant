@@ -1,0 +1,25 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Generated reports
+reports/
+
+# ChromaDB / vector database
+chroma_db/
+data/chroma/
+
+# OS files
+.DS_Store
